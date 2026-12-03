@@ -92,8 +92,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":24.784498598322653,"top":80.09123159251807,"width":50.71372649368995,"height":5.826312542314067} },
-    contagem: { mostrarTexto:false, posicao: {"left":25.131397260383928,"top":79.67982502921464,"width":50.003959137420864,"height":6.767545703375346} }
+    presentes: { mostrarTexto:false, posicao: {"left":24.784498598322653,"top":87.68617519162737,"width":49.282422829552566,"height":6.631832606699484} },
+    dresscode: { mostrarTexto:false, posicao: {"left":23.124920127795527,"top":87.80609744887624,"width":53.329079722444085,"height":7.26582100668147} },
+    contagem: { mostrarTexto:false, posicao: {"left":23.495623872804057,"top":88.42550781479872,"width":51.84421784848316,"height":7.112764825464708} }
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -102,11 +103,11 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: { left:21.4490105660151, top:57.77250445052815, width:24.145926889936355, height:10.436418156739128 },
-        map: { left:54.21605744600615, top:57.67367328828155, width:24.37935324988036, height:10.387021124009316 },
-        gift: { left:21.367922159304232, top:71.91182900064055, width:24.663606830112013, height:10.288220897021766 },
-        dress: { left:21.367922159304232, top:71.91182900064055, width:24.663606830112013, height:10.288220897021766 },
-        countdown: { left:53.85581957292378, top:72.20140603191398, width:24.644323205830915, height:10.052636049857652 }
+        confirm: { left:9.385125282468774, top:63.296093809305205, width:24.145926889936355, height:10.436418156739128 },
+        map: { left:68.52914088749976, top:63.5424905486582, width:21.72121564504809, height:10.156875042616408 },
+        gift: { left:16.46058639652468, top:77.78064187126209, width:29.775427916373992, height:11.554050683213475 },
+        dress: { left:39.15705329947995, top:63.626433988087165, width:23.027817842492205, height:10.288220897021766 },
+        countdown: { left:54.46922874325126, top:77.95514586183906, width:28.7337800748405, height:11.20338401584267 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
@@ -121,7 +122,7 @@ window.CONFIG = {
     textoFinal: "A festa começou!",
     corNumero: "#ffffff",
     corLegenda: "#ffffff",
-    posicao: { left:9.85354569289105, top:49.69785551143221, width:81.32488344353095, height:9.398468364037468 }
+    posicao: { left:10.262485139776034, top:53.95561947377268, width:79.89357977939358, height:9.398468364037468 }
   },
 
   // ----- MÚSICA DE FUNDO -------------------------------------------------
