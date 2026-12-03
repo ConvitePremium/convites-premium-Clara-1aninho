@@ -52,7 +52,7 @@ window.CONFIG = {
     whatsapp: true,
     localizacao: true,
     presentes: true,
-    dresscode: false,
+    dresscode: true,
     manual: false,
     contagem: true
   },
@@ -105,6 +105,7 @@ window.CONFIG = {
         confirm: { left:21.4490105660151, top:57.77250445052815, width:24.145926889936355, height:10.436418156739128 },
         map: { left:54.21605744600615, top:57.67367328828155, width:24.37935324988036, height:10.387021124009316 },
         gift: { left:21.367922159304232, top:71.91182900064055, width:24.663606830112013, height:10.288220897021766 },
+        dress: { left:21.367922159304232, top:71.91182900064055, width:24.663606830112013, height:10.288220897021766 },
         countdown: { left:53.85581957292378, top:72.20140603191398, width:24.644323205830915, height:10.052636049857652 }
   },
 
@@ -116,7 +117,7 @@ window.CONFIG = {
   // corLegenda altera a cor de Meses, Dias, Horas, Min e Seg.
   // Aceita hexadecimal, nome de cor ou rgb().
   contagem: {
-    dataEvento: "2027-04-29T18:30:00",
+    dataEvento: "2027-10-01T14:00:00",
     textoFinal: "A festa começou!",
     corNumero: "#ffffff",
     corLegenda: "#ffffff",
