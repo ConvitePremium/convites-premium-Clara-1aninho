@@ -724,7 +724,7 @@
           const names=[...rsvpNames.querySelectorAll("input")].map(el=>el.value.trim().replace(/\s+/g," "));
           message=[
             "*CONFIRMAÇÃO DE PRESENÇA*", "",
-            "Olá! Que alegria poder participar da festa de *"+nomeFesta+"*!", "",
+            "Olá! Que alegria poder participar da festa da *"+nomeFesta+"*!", "",
             "*Vamos à festa!*", "*Quantidade de pessoas:* "+names.length, "",
             "*Nomes dos convidados:*",
             ...names.map((n,i)=>(i+1)+". "+n), "",
@@ -733,7 +733,7 @@
         }else{
           message=[
             "*CONFIRMAÇÃO DE PRESENÇA*", "",
-            "Olá! Muito obrigado pelo convite para a festa de *"+nomeFesta+"*.", "",
+            "Olá! Muito obrigado pelo convite para a festa da *"+nomeFesta+"*.", "",
             "Infelizmente, *não poderemos comparecer*.",
             "Desejamos uma celebração linda, cheia de amor, alegria e momentos inesquecíveis!"
           ].join("\n");
